@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="36" viewBox="0 0 320 96" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0bde7a" />
+      <stop offset="1" stop-color="#0b74de" />
+    </linearGradient>
+  </defs>
+  <rect rx="12" width="96" height="96" fill="url(#g)" />
+  <g transform="translate(18,20)" fill="#fff" font-family="Inter, sans-serif">
+    <text x="60" y="22" font-size="28" font-weight="700">Turf</text>
+    <text x="60" y="46" font-size="20" fill="#e6f9f0">Mgmt</text>
+    <circle cx="18" cy="18" r="10" fill="#fff" opacity="0.14" />
+  </g>
+</svg>
